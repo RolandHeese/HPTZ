@@ -331,8 +331,12 @@ footer ul {
 .prose ul { margin: 0 0 1rem 1.25rem; padding: 0; }
 .prose li { margin: 0 0 0.35rem; }
 
-.map { display: block; width: 100%; max-width: 640px; height: auto; margin: 1rem 0 0.25rem; border: 1px solid #B2B2B2; border-radius: 12px; }
+.map { display: block; width: 100%; max-width: 832px; height: auto; margin: 1rem 0 0.25rem; border: 1px solid #B2B2B2; border-radius: 12px; }
 .caption { font-size: 0.9rem; color: #444; margin: 0 0 1rem; }
+
+.map-block { width: 832px; max-width: 100%; margin: 1rem auto 0; }
+.map-block .map { margin: 0 0 0.25rem; }
+.map-block p { margin: 0 0 1rem; }
 
 @media (max-width: 900px) {
   .nav-desktop { display: none; }
