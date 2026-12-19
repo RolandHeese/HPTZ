@@ -323,6 +323,14 @@ footer ul {
 }
 
 /* Mobile */
+
+.wrap.narrow { max-width: 900px; }
+.prose { max-width: 74ch; }
+.prose h2 { margin-top: 2rem; }
+.prose p { margin: 0 0 1rem; }
+.prose ul { margin: 0 0 1rem 1.25rem; padding: 0; }
+.prose li { margin: 0 0 0.35rem; }
+
 @media (max-width: 900px) {
   .nav-desktop { display: none; }
   .nav-mobile { display: block; }

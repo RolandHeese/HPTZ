@@ -3,6 +3,7 @@ Stand: 17.12.2026
 
 Enthalten (nur der fertige Stand, kein Quellcode):
   index.htm
+  datenschutz.htm
   assets/site.css
   assets/img/14123.jpg
 
