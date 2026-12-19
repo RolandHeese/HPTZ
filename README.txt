@@ -6,8 +6,10 @@ Enthalten (nur der fertige Stand, kein Quellcode):
   datenschutz.htm
   impressum.htm
   leitbild.htm
+  kontakt-anfahrt.htm
   assets/site.css
   assets/img/14123.jpg
+  assets/img/map-warburg.jpg
 
 Start: index.htm doppelklicken (ordnerlokal, ohne Server).
 Wichtig: Der Ordner muss unverändert bleiben – CSS und Bild sind

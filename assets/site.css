@@ -331,6 +331,9 @@ footer ul {
 .prose ul { margin: 0 0 1rem 1.25rem; padding: 0; }
 .prose li { margin: 0 0 0.35rem; }
 
+.map { display: block; width: 100%; max-width: 640px; height: auto; margin: 1rem 0 0.25rem; border: 1px solid #B2B2B2; border-radius: 12px; }
+.caption { font-size: 0.9rem; color: #444; margin: 0 0 1rem; }
+
 @media (max-width: 900px) {
   .nav-desktop { display: none; }
   .nav-mobile { display: block; }
