@@ -1,7 +1,7 @@
-Therapiezentrum Warburg – Website-Release
+Therapiezentrum Warburg – Website (GitHub Pages)
 Stand: 17.12.2026
 
-Enthalten:
+Enthalten (nur der fertige Stand, kein Quellcode):
   index.htm
   assets/site.css
   assets/img/14123.jpg
@@ -12,4 +12,4 @@ relativ verlinkt. Dateien nicht umbenennen.
 
 Zeichensatz: UTF-8. Sonderzeichen (ä, ö, ü, ß) sind korrekt gespeichert.
 
-Quellcode (template.html, content/, build.py) liegt separat in ../.
+Deployment über GitHub Pages: Branch main, Ordner / (Root).
