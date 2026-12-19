@@ -5,6 +5,7 @@ Enthalten (nur der fertige Stand, kein Quellcode):
   index.htm
   datenschutz.htm
   impressum.htm
+  leitbild.htm
   assets/site.css
   assets/img/14123.jpg
 
